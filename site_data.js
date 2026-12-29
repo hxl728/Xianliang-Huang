@@ -272,7 +272,7 @@ window.SITE_DATA = {
     {
       "period": "2014.09-2018.06",
       "role": "B.S. in Mathematics and Applied Mathematics",
-      "place": "Nanchang University",
+      "place": "Xiamen University",
       "detail": "Foundation in mathematical modeling, optimization, and computation."
     }
   ],
